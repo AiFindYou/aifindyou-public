@@ -28,3 +28,8 @@ The AiFindYou score is a diagnostic indicator of public cite-readiness. It does 
 ## Status
 
 Early access. Public methodology, examples and implementation resources will be added here as they are validated.
+
+## Public documentation
+
+- [Methodology](docs/methodology.md)
+- [Privacy and data use](docs/privacy-and-data-use.md)
